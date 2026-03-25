@@ -6,7 +6,7 @@ start controle de versão via git
 
 in bash
 ```
-git initi
+git init
 ``` 
 
 Se a branch master foi iniciada, trocar para:
@@ -27,3 +27,22 @@ in bash
 git status
 ```
 
+Padrão de importação
+in package.json {"type": "module"}
+```
+"module"
+```
+
+Start Project
+in bash
+```
+npm run dev
+```
+
+BD project : "mysql"
+
+Install BD `mysql2`
+in bash
+```
+npm install mysql2
+``` 
